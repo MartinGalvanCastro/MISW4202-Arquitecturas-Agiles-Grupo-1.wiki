@@ -27,6 +27,6 @@ Como Sistema de ABCall, cuando se detecte una actividad sospechosa en una llamad
 ## HU009 Generar reportes personalizados para diferentes equipos
 Como Gerente de ABCall, cuando necesite generar un reporte personalizado para un equipo específico (ventas, soporte técnico, etc.) dado que el sistema opera normalmente quiero poder seleccionar los indicadores relevantes y el rango de fechas para evaluar el desempeño del equipo. Esto debe suceder en menos de 10 segundos.
 
-#HU010 Integrar con sistemas externos para ofrecer servicios adicionales
+##HU010 Integrar con sistemas externos para ofrecer servicios adicionales
 Como Arquitecto de software de ABCall, cuando se requiera integrar el sistema con una plataforma externa (CRM, ERP, etc.) dado que el sistema opera normalmente quiero poder establecer conexiones seguras y sincronizar datos relevantes para ampliar las funcionalidades del sistema y ofrecer un servicio más completo Esto debe suceder en un plazo máximo de 2 días hábiles.
 
